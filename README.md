@@ -13,7 +13,7 @@
 * **Native C++17 Engine:** Compiled directly to machine code for instant startup and high-speed execution.
 * **Zero-UAC Installation:** Installs per-user (`HKCU`) with custom file icons and context-menu integration (`Open with Bread`).
 * **Built-in Storage & Crash Logs:** Native `.bros` database persistence and automatic `.bruh` runtime error reporting with an integrated terminal editor.
-* **Official VS Code Extension:** Full syntax highlighting available directly on the Visual Studio Marketplace under **`Bread Language Support`** by **TMOEfeTacev**.
+* **Official VS Code Extension:** Full syntax highlighting available directly on the Visual Studio Marketplace under **`Bread Programming Language Extension`** by **TMOEfeTacev**.
 
 ### 📁 File Ecosystem
 
@@ -87,7 +87,7 @@ exit;
 
 ### 🚀 Kurulum
 1. Bu deponun sağ tarafındaki **Releases (Sürümler)** bölümünden **`BreadSetup_v2.0.exe`** dosyasını indirin ve kurun (yönetici izni istemez).
-2. **VS Code** Eklentiler (`Ctrl + Shift + X`) bölümünden **TMOEfeTacev** yayıncısına ait **`Bread Language Support`** eklentisini kurun.
+2. **VS Code** Eklentiler (`Ctrl + Shift + X`) bölümünden **TMOEfeTacev** yayıncısına ait **`Bread Programming Language Extension`** eklentisini kurun.
 3. Herhangi bir `.br` dosyasına çift tıklayarak çalıştırın.
 
 ---

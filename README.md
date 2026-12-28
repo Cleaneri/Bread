@@ -1,3 +1,4 @@
+![Bread Logo](icon.png)
 # 🥖 Bread Programming Language (v2.0)
 
 > 🌐 **Language / Dil:** [English](#-english-documentation) | [Türkçe](#-türkçe-dokümantasyon)
